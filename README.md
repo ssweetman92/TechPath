@@ -13,3 +13,6 @@ Run npm install, npx playwright install chromium, npm test. GitHub Actions runs 
 
 ## Limitations
 Daily planner uses remaining timed work and current date, not a full calendar of holidays. Unknown durations excluded. Course edits/reordering affect planner, not original baseline schedule. Timer records whole minutes capped at remaining task time. Calendar events are all-day. PDF via browser print. Backup merge is local, not cross-device sync. Official exam booking is manual. Some resource links are search/provider pages. No exam purchases made. 
+
+## Version 2.1 — Schedule manager
+Open Schedule manager to remove or skip topics or entire pathways. Restore any excluded topic without losing notes or progress. Active schedule, daily planner and calendar export omit excluded work. Original roadmap and baseline analytics remain reference figures. Qualification targets are not automatically removed. Export a backup before updating; upload files to the same repository and activate the update when offered.
